@@ -8,7 +8,7 @@ NODES=2
 NTASKS_PER_NODE=192
 MEM_PER_CPU=4000M # 2000
 TIME_LIMIT="48:00:00"
-ACCOUNT="plgal2o2pc-cpu-bigmem" # plgal2o2pc-cpu
+ACCOUNT="xxx-cpu-bigmem" # xxx-cpu
 PARTITION="plgrid-bigmem" # plgrid
 
 # Template files for modification
