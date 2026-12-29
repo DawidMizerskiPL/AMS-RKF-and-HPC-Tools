@@ -8,7 +8,7 @@
 #SBATCH --ntasks-per-node=192
 #SBATCH --time=48:00:00
 #SBATCH --mem-per-cpu=2000M ###4000M
-#SBATCH -A plgal2o2pc-cpu ###plgal2o2pc-cpu-bigmem
+#SBATCH -A xxx-cpu ###xxx-cpu-bigmem
 #SBATCH -p plgrid ###plgrid-bigmem
 #SBATCH --output="%x_%j.out"
 #SBATCH --error="%x_%j.err"
